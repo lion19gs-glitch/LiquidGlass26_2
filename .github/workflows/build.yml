@@ -1,0 +1,23 @@
+name: Build LiquidGlass26 DEB
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Theos kur
+        uses: Randomblock1/theos-action@v1
+
+      - name: Derle
+        run: make package FINALPACKAGE=1
+
+      - name: DEB yukle
+        uses: actions/upload-artifact@v4
+        with:
+          name: LiquidGlass26-deb
+          path: packages/*.deb
