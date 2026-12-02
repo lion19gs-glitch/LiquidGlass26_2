@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.lion19gs.liquidglass26</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Enable Liquid Glass</string>
+			<key>PostNotification</key>
+			<string>com.lion19gs.liquidglass26/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.lion19gs.liquidglass26</string>
+			<key>key</key>
+			<string>dockEnabled</string>
+			<key>label</key>
+			<string>Liquid Glass Dock</string>
+			<key>PostNotification</key>
+			<string>com.lion19gs.liquidglass26/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.lion19gs.liquidglass26</string>
+			<key>key</key>
+			<string>widgetsEnabled</string>
+			<key>label</key>
+			<string>Liquid Glass Widgets</string>
+			<key>PostNotification</key>
+			<string>com.lion19gs.liquidglass26/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.lion19gs.liquidglass26</string>
+			<key>key</key>
+			<string>clockEnabled</string>
+			<key>label</key>
+			<string>Liquid Glass Clock</string>
+			<key>PostNotification</key>
+			<string>com.lion19gs.liquidglass26/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.35</real>
+			<key>defaults</key>
+			<string>com.lion19gs.liquidglass26</string>
+			<key>key</key>
+			<string>glassIntensity</string>
+			<key>min</key>
+			<real>0.10</real>
+			<key>max</key>
+			<real>0.75</real>
+			<key>showValue</key>
+			<true/>
+			<key>PostNotification</key>
+			<string>com.lion19gs.liquidglass26/ReloadPrefs</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>LiquidGlass26</string>
+</dict>
+</plist>
