@@ -342,6 +342,6 @@ static void LGManageTimer(UIView *dv) {
         LGPrefsChanged,
         (__bridge CFStringRef)kLGNotifyName,
         NULL,
-        CFNotificationSuspensionStrategyCoalesce
+        CFNotificationSuspensionBehaviorCoalesce
     );
 }
